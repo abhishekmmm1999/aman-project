@@ -25,7 +25,7 @@ export const COACH_DETAILS = {
   motto: '80% Nutrition + 20% Exercise = 100% Mindset',
   coachImage: amanSirPortrait,
   consultationImage: amanConsultationImg,
-  bio: 'Mr. Aman Sir is a dedicated wellness coach and certified nutrition counselor based in Jaunpur, Uttar Pradesh. Through JP & Sons Nutrition, he has personally guided over 100 men and women to lose stubborn fat, gain lean muscle, boost metabolic energy, and build lifelong healthy eating habits.',
+  bio: 'Mr. Aman Sir is a dedicated wellness coach and certified nutrition counselor based in Bhonda, Jaunpur, Uttar Pradesh. Through JP & Sons Nutrition, he has personally guided over 100 men and women to lose stubborn fat, gain lean muscle, boost metabolic energy, and build lifelong healthy eating habits.',
   credentials: [
     'Certified Holistic Wellness & Diet Coach',
     'Body Composition & Fat Loss Specialist',
@@ -634,7 +634,7 @@ export const TRANSFORMATION_STORIES: TransformationStory[] = [
     id: 'ravi-sharma',
     name: 'Aman Maurya',
     age: 26,
-    location: 'Jaunpur, Uttar Pradesh',
+    location: 'Bhonda, Jaunpur, Uttar Pradesh',
     duration: '4 Months',
     weightChange: '-18 kg Fat Loss',
     beforeWeight: '94 kg',
@@ -740,7 +740,7 @@ export const FAQS = [
   },
   {
     question: 'How do I order products or stacks seen on this website?',
-    answer: 'You can add items to your Consultation Cart on this website and click "Send Order to Aman Sir via WhatsApp", or directly message Mr. Aman Sir at +91 87262 47775 with your desired products. You can pay via UPI (Google Pay, PhonePe, Paytm), Net Banking, or Cash at the Jaunpur Center.'
+    answer: 'You can add items to your Consultation Cart on this website and click "Send Order to Aman Sir via WhatsApp", or directly message Mr. Aman Sir at +91 87262 47775 with your desired products. You can pay via UPI (Google Pay, PhonePe, Paytm), Net Banking, or Cash at the Bhonda, Jaunpur Center.'
   },
   {
     question: 'What is the timing and exact location of JP & Sons Nutrition Center?',
