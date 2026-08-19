@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (function() {
+        try {
+          if (typeof window !== 'undefined') {
+            var _nativeFetch = window.fetch;
+            var _currentFetch = _nativeFetch ? function() {
+              return _nativeFetch.apply(window, arguments);
+            } : null;
+
+            Object.defineProperty(window, 'fetch', {
+              get: function() {
+                return _currentFetch;
+              },
+              set: function(val) {
+                _currentFetch = val;
+              },
+              configurable: true,
+              enumerable: true
+            });
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JP & Sons Nutrition | Certified Health & Wellness Center Jaunpur</title>
+    <meta name="description" content="Official website of JP & Sons Nutrition, Jaunpur. Certified wellness coaching by Mr. Aman Sir, authentic nutrition shakes, energy drinks, weight loss & muscle gain programs." />
+    <meta property="og:title" content="JP & Sons Nutrition — Health & Transformation Center" />
+    <meta property="og:description" content="Transform your life with personalized nutrition plans and guidance by Mr. Aman Sir. Jaunpur, UP." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0f3822" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#fbfbf9] text-[#1c241e] font-sans antialiased selection:bg-emerald-200 selection:text-emerald-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

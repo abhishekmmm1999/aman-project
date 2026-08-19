@@ -1,0 +1,8 @@
+{
+  "name": "JP & Sons Nutrition",
+  "description": "Premium wellness, nutritional supplements, and certified health coaching by Mr. Aman Sir in Jaunpur, Uttar Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
