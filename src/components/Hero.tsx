@@ -207,11 +207,11 @@ export const Hero: React.FC<HeroProps> = ({
               {/* Stats Bar */}
               <div className="grid grid-cols-3 gap-2 text-center pt-2">
                 <div className="bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-100">
-                  <p className="text-lg font-black text-[#0f3822]">500+</p>
+                  <p className="text-lg font-black text-[#0f3822]">100+</p>
                   <p className="text-[10px] font-semibold text-gray-600">Transformations</p>
                 </div>
                 <div className="bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-100">
-                  <p className="text-lg font-black text-[#0f3822]">6+ Yrs</p>
+                  <p className="text-lg font-black text-[#0f3822]">2+ Yrs</p>
                   <p className="text-[10px] font-semibold text-gray-600">Experience</p>
                 </div>
                 <div className="bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-100">
