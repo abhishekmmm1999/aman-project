@@ -40,7 +40,7 @@ export const Hero: React.FC<HeroProps> = ({
             {/* Verification Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/80 border border-emerald-300/60 text-emerald-900 text-xs font-bold tracking-wide shadow-sm">
               <ShieldCheck className="w-4 h-4 text-emerald-700" />
-              <span>Official Nutrition & Wellness Center — Jaunpur, UP</span>
+              <span>Official Nutrition & Wellness Center — Bhonda, Jaunpur, UP</span>
             </div>
 
             {/* Main Headline */}
@@ -53,7 +53,7 @@ export const Hero: React.FC<HeroProps> = ({
 
             {/* Value Proposition */}
             <p className="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl font-normal">
-              Welcome to <strong>JP & Sons Nutrition</strong>. Under the personal mentorship of certified coach <strong>Mr. Aman Sir</strong>, experience genuine meal-replacement formulas, metabolism-boosting tea mixes, and targeted nutrition plans tailored precisely to your body composition.
+              Welcome to <strong>JP & Sons Nutrition</strong>, where certified coach <strong>Mr. Aman Sir</strong>, provides personalized guidance and nutrition plans to help you manage your weight, support your fitness, meet your nutritional needs, and improve your skincare with genuine meal-replacement products and metabolism-supporting tea mixes.
             </p>
 
             {/* Quick Goal Selector Chips */}

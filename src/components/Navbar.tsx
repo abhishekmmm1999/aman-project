@@ -75,7 +75,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="flex items-center gap-1.5 font-medium hover:text-white transition-colors bg-emerald-950/80 hover:bg-emerald-900/90 px-2.5 py-1 rounded-full border border-emerald-800/60"
             >
               <Phone className="w-3.5 h-3.5 text-emerald-400" />
-              <span className="text-emerald-200">Coach Aman Sir:</span>
+              <span className="text-emerald-200">Mr. Aman Sir:</span>
               <strong className="text-white font-bold">{COACH_DETAILS.phone}</strong>
             </a>
 

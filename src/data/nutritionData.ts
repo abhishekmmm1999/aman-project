@@ -25,7 +25,7 @@ export const COACH_DETAILS = {
   motto: '80% Nutrition + 20% Exercise = 100% Mindset',
   coachImage: amanSirPortrait,
   consultationImage: amanConsultationImg,
-  bio: 'Mr. Aman Sir is a dedicated wellness coach and certified nutrition counselor based in Bhonda, Jaunpur, Uttar Pradesh. Through JP & Sons Nutrition, he has personally guided over 100 men and women to lose stubborn fat, gain lean muscle, boost metabolic energy, and build lifelong healthy eating habits.',
+  bio: 'Mr. Aman Sir is a dedicated wellness coach and certified nutrition counselor based in Bhonda, Jaunpur, Uttar Pradesh. Through JP & Sons Nutrition, he has personally guided 100+ men and women in achieving their health and wellness goals, including managing weight, building lean muscle, improving energy levels, and developing healthy eating habits for long-term wellness.',
   credentials: [
     'Certified Holistic Wellness & Diet Coach',
     'Body Composition & Fat Loss Specialist',

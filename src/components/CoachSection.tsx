@@ -132,7 +132,7 @@ export const CoachSection: React.FC<CoachSectionProps> = ({ onBookConsultation }
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                   <div>
                     <h4 className="text-xs font-bold text-gray-900">Personalized Indian Diet Charts</h4>
-                    <p className="text-[11px] text-gray-600 mt-0.5">Tailored to your daily home routine, veg/non-veg meals, and work schedule.</p>
+                    <p className="text-[11px] text-gray-600 mt-0.5">Customized to your daily routine, food preferences (veg/non-veg), and work schedule.</p>
                   </div>
                 </div>
 
