@@ -122,7 +122,7 @@ export const CoachSection: React.FC<CoachSectionProps> = ({ onBookConsultation }
                   Our Core Golden Rule
                 </span>
                 <p className="text-base sm:text-lg font-black tracking-tight leading-snug">
-                  &ldquo;80% Cellular Nutrition + 20% Physical Activity = 100% Mindset&rdquo;
+                  &ldquo;80% Nutrition + 20% Physical Activity & Diet = 100% Mindset&rdquo;
                 </p>
                 <p className="text-xs text-emerald-100">
                   We don&apos;t believe in crash starvation diets or exhausting gym hours. We replenish your body at the cellular level so metabolism naturally accelerates.

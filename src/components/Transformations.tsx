@@ -102,7 +102,8 @@ export const Transformations: React.FC<TransformationsProps> = ({ onStartTransfo
 
               {/* Program Used */}
               <div className="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-gray-200/80 text-gray-800">
-                Recommended Plan: {activeStory.program}
+                {/* Recommended Plan: {activeStory.program} */}
+                Disclaimer: Results may vary from person to person depending on individual factors, lifestyle, diet, and consistency.
               </div>
 
               {/* Personal Story Quote */}

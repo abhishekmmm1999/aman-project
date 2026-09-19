@@ -189,7 +189,7 @@ export const Hero: React.FC<HeroProps> = ({
                     Jaunpur Wellness Protocol
                   </span>
                   <h3 className="text-lg sm:text-xl font-bold leading-tight">
-                    80% Nutrition + 20% Workout = 100% Guaranteed Transformation
+                    80% Nutrition + 20% Workout & Diet = 100% Guaranteed Transformation
                   </h3>
                   <div className="space-y-1.5 text-xs text-emerald-100 font-normal">
                     <p>✔ Formula 1 Nutritional Meal Replacement Shake</p>
