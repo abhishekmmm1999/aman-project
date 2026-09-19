@@ -9,6 +9,7 @@ import transYouthMuscleImg3 from '../assets/images/Before-after5.jpg';
 
 export const COACH_DETAILS = {
   name: 'Mr. Aman Sir',
+  title1: '(Founder, JP & Sons Nutrition)',
   title: 'Certified Wellness Coach & Nutrition Specialist',
   company: 'JP & Sons Nutrition',
   phone: '+91 87262 47775',

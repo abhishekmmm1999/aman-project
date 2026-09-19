@@ -49,6 +49,9 @@ export const CoachSection: React.FC<CoachSectionProps> = ({ onBookConsultation }
                       <h3 className="text-2xl sm:text-3xl font-black font-display text-white">
                         {COACH_DETAILS.name}
                       </h3>
+                      <p className="text-base text-emerald-200 font-medium mt-0.5">
+                        {COACH_DETAILS.title1}
+                      </p>
                       <p className="text-xs text-emerald-200 font-medium mt-0.5">
                         {COACH_DETAILS.title}
                       </p>
